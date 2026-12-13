@@ -20,7 +20,7 @@ I build web and mobile products end to end: the screens people use, and the APIs
 | Senior Software Engineer | MyRepublic | 05/2024 – present |
 | Senior Full-Stack Developer | Slash Digital | 06/2022 – 12/2023 |
 | Senior Software Engineer | Vouch Concierge | 01/2022 – 06/2022 |
-| Lead Software Engineer (team of 3) | WhatsHalal | 02/2020 – 01/2022 |
+| Lead Software Engineer (team of 5) | WhatsHalal | 02/2020 – 01/2022 |
 | Senior Application Developer | Al-Qolam | 03/2018 – 02/2020 |
 | Application Support Engineer | Aplikanusa Lintasarta | 01/2017 – 02/2018 |
 | Junior Application Developer | Mitra Integrasi Informatika | 04/2014 – 12/2016 |

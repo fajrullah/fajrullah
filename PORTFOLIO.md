@@ -173,7 +173,7 @@ Senior Full-Stack Developer on client projects across fintech, social media and 
 
 ## WhatsHalal (2020 – 2022)
 
-Lead Software Engineer, leading a team of 3 engineers. Set up code review and release processes, and ran the platform in production on AWS (EC2, S3): releases, backups and monitoring.
+Lead Software Engineer, leading a team of 5 engineers. Set up code review and release processes, and ran the platform in production on AWS (EC2, S3): releases, backups and monitoring.
 
 ### WhatsHalal ATeMS
 
